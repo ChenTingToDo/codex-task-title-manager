@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex 任务标题管理器"
+  short_description: "每晚按分支新增内容手动维护可恢复的 Codex 任务标题"
+  default_prompt: "Use $codex-task-title-manager to show title-format choices using my actual local projects before renaming anything."
